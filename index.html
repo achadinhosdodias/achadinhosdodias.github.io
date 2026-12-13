@@ -232,7 +232,7 @@ const step=d=>{const f=pg.querySelector('figure');const w=f?f.getBoundingClientR
 document.getElementById('prev').addEventListener('click',()=>step(-1));
 document.getElementById('next').addEventListener('click',()=>step(1));
 pg.tabIndex=0;pg.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
-document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(a=>a.addEventListener('click',()=>{try{fbq('track','InitiateCheckout',{content_name:'Site Pronto pelo Celular',value:27.60,currency:'BRL'})}catch(e){}}));
+document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(a=>a.addEventListener('click',()=>{try{fbq('trackCustom','CliqueComprar',{content_name:'Site Pronto pelo Celular',value:27.60,currency:'BRL'})}catch(e){}}));
 const bar=document.getElementById('bar'),hero=document.querySelector('.hero');
 const io=new IntersectionObserver(es=>{es.forEach(en=>bar.classList.toggle('on',!en.isIntersecting))});
 io.observe(hero);
