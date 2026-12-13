@@ -94,6 +94,15 @@ body{padding-bottom:84px}}
 @media(max-width:480px){.feat{grid-template-columns:minmax(0,1fr)}.guar{flex-direction:column;text-align:center}}
 @media(prefers-reduced-motion:reduce){.bar{transition:none}}
 </style>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1130236673350031');
+fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'Site Pronto pelo Celular',value:27.60,currency:'BRL'});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1130236673350031&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
 </head>
 <body>
 
@@ -223,6 +232,7 @@ const step=d=>{const f=pg.querySelector('figure');const w=f?f.getBoundingClientR
 document.getElementById('prev').addEventListener('click',()=>step(-1));
 document.getElementById('next').addEventListener('click',()=>step(1));
 pg.tabIndex=0;pg.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(a=>a.addEventListener('click',()=>{try{fbq('track','InitiateCheckout',{content_name:'Site Pronto pelo Celular',value:27.60,currency:'BRL'})}catch(e){}}));
 const bar=document.getElementById('bar'),hero=document.querySelector('.hero');
 const io=new IntersectionObserver(es=>{es.forEach(en=>bar.classList.toggle('on',!en.isIntersecting))});
 io.observe(hero);
