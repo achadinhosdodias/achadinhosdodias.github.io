@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Site pronto para o seu negócio em 24h</title>
+<meta name="description" content="Eu faço o site do seu negócio em até 24h por R$47, sem mensalidade. Serviços, preços, fotos e botão do WhatsApp.">
+<meta property="og:title" content="Site pronto para o seu negócio em 24h — R$47">
+<meta property="og:description" content="Você manda as informações, eu monto o site. Sem mensalidade.">
+<meta property="og:image" content="../s-doces.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b1020;--cream:#fbf7f1;--ink:#121626;--mute:#5b6278;--green:#1fa855;--green2:#16893f;--mint:#7ee0a6;--line:#e7e1d6;--red:#e0574f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1140px;margin:0 auto}
+.dark{background:var(--navy);color:#fff}
+h1,h2,h3{font-weight:900;letter-spacing:-.025em;line-height:1.06;margin:0}
+h1{font-size:clamp(38px,6vw,64px)}
+h2{font-size:clamp(30px,3.8vw,46px);margin-bottom:14px}
+h3{font-size:20px;font-weight:800;letter-spacing:-.01em}
+p{margin:0}
+.kick{color:var(--mute);font-size:18px;max-width:40em;margin-bottom:30px}
+.dark .kick{color:#b8c0de}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--green);color:#fff;text-decoration:none;font-weight:900;font-size:20px;padding:19px 30px;border-radius:999px;box-shadow:0 8px 0 var(--green2),0 14px 30px #1fa85555;animation:pulse 2.4s ease-in-out infinite}
+.btn svg{flex:none}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+.top{background:var(--green);color:#fff;text-align:center;font-weight:800;font-size:15px;padding:9px 16px}
+.hero{background:radial-gradient(900px 640px at 78% 28%,#20306a 0%,var(--navy) 62%)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center}
+.tag{display:inline-flex;gap:8px;align-items:center;background:#ffffff14;border:1px solid #ffffff2a;color:#d4f3e1;font-weight:700;font-size:14px;padding:7px 14px;border-radius:999px;margin-bottom:20px}
+.hero h1 b{color:var(--mint)}
+.lead{font-size:clamp(18px,2vw,21px);color:#c3c9e2;margin:20px 0 26px;max-width:34em}
+.pricebox{display:flex;align-items:baseline;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.pricebox strong{font-size:48px;font-weight:900;letter-spacing:-.03em;white-space:nowrap}
+.pricebox span{color:#aab2d4;font-size:16px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;color:#aab2d4;font-size:15px}
+.trust span::before{content:"✓ ";color:var(--mint);font-weight:900}
+.duo{position:relative;height:clamp(420px,52vw,560px)}
+.duo img{position:absolute;width:56%;border-radius:30px;box-shadow:0 30px 60px #000a}
+.duo .a{left:0;top:0;transform:rotate(-4deg)}
+.duo .b{right:0;bottom:0;transform:rotate(4deg)}
+.badge{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#fff;color:var(--ink);border-radius:20px;padding:14px 18px;text-align:center;box-shadow:0 20px 40px #0009;font-weight:900;line-height:1.1}
+.badge b{display:block;font-size:30px;color:var(--green2)}
+.inc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.inc div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px 18px 58px;position:relative;font-weight:700}
+.inc div::before{content:"✓";position:absolute;left:18px;top:17px;width:28px;height:28px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:15px}
+.inc small{display:block;font-weight:500;color:var(--mute);font-size:15px;margin-top:2px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
+.steps article{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:22px;padding:24px}
+.steps article::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--green);color:#fff;font-weight:900;font-size:20px;margin-bottom:14px}
+.steps p{color:#b8c0de;font-size:16px;margin-top:6px}
+.gal{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 18px;scrollbar-width:thin}
+.gal figure{flex:0 0 min(220px,58vw);scroll-snap-align:start;margin:0;text-align:center}
+.gal img{width:100%;aspect-ratio:304/560;object-fit:cover;object-position:top;border-radius:28px;box-shadow:0 18px 36px #0b102033;background:#fff}
+.gal figcaption{font-weight:800;margin-top:12px}
+.nav{display:flex;gap:10px;margin-top:6px}
+.nav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:20px;cursor:pointer}
+.vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.vs article{border-radius:24px;padding:26px}
+.vs .no{background:#f3e9e7;border:1px solid #ecd3cf}
+.vs .yes{background:#e3f5ea;border:1px solid #bfe6cd}
+.vs h3{margin-bottom:14px}
+.vs ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.vs li{padding-left:30px;position:relative;font-weight:600}
+.no li::before{content:"✕";position:absolute;left:0;color:var(--red);font-weight:900}
+.yes li::before{content:"✓";position:absolute;left:0;color:var(--green2);font-weight:900}
+.send{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.chat{background:#0b141a;border-radius:28px;padding:22px;display:grid;gap:10px;max-width:420px;justify-self:center;width:100%;box-shadow:0 30px 60px #0b102044}
+.msg{background:#1f2c33;color:#e9edef;padding:12px 14px;border-radius:14px;font-size:15px;max-width:88%}
+.msg.me{background:#005c4b;justify-self:end}
+.faq{max-width:780px;display:grid;gap:10px}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px}
+summary{font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--green);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);margin-top:8px}
+.end{text-align:center}
+.end p{color:#aab2d4;margin:14px 0 26px}
+.foot{color:#7f87ab;font-size:14px;text-align:center;padding-top:30px}
+.bar{display:none}
+@media(max-width:960px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.inc{grid-template-columns:repeat(2,minmax(0,1fr))}.send{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.hgrid,.vs{grid-template-columns:minmax(0,1fr)}.hero .btn{width:100%}.duo{height:min(110vw,480px)}
+.bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:5;gap:12px;align-items:center;background:var(--navy);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));box-shadow:0 -8px 24px #0005;transform:translateY(110%);transition:transform .25s}
+.bar.on{transform:none}.bar .t{color:#fff;font-weight:900;white-space:nowrap}.bar .t small{display:block;color:#aab2d4;font-weight:600;font-size:13px}.bar .btn{flex:1;font-size:16px;padding:13px 14px;box-shadow:none;animation:none}
+body{padding-bottom:84px}}
+@media(max-width:520px){.inc,.steps{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.btn{animation:none}.bar{transition:none}html{scroll-behavior:auto}}
+</style>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1130236673350031');
+fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'Site feito para voce',value:47,currency:'BRL'});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1130236673350031&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
+</head>
+<body>
+<div class="top">⚡ Entrega em até 24h • R$47 sem mensalidade</div>
+
+<section class="band dark hero">
+ <div class="wrap hgrid">
+  <div>
+   <span class="tag">🛠️ Você manda as informações, eu monto o site</span>
+   <h1>Seu negócio com <b>site pronto em 24h</b>, sem você mexer em nada</h1>
+   <p class="lead">Eu faço o site do seu negócio com seus serviços, preços, fotos e um botão que abre direto o seu WhatsApp. Você só me manda as informações pelo WhatsApp e recebe o link pronto para colocar na bio.</p>
+   <div class="pricebox"><strong>R$47</strong><span>pagamento único • sem mensalidade</span></div>
+   <a class="btn wa" href="#">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>
+    Quero meu site no WhatsApp</a>
+   <div class="trust"><span>Pronto em até 24h</span><span>Pix</span><span>Sem mensalidade</span><span>1 ajuste incluso</span></div>
+  </div>
+  <div class="duo">
+   <img class="a" src="../s-doces.jpg" alt="Exemplo de site de confeitaria">
+   <img class="b" src="../s-barbearia.jpg" alt="Exemplo de site de barbearia">
+   <div class="badge">Pronto em<b>24h</b></div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>O que vem no seu site</h2>
+  <p class="kick">Tudo o que o cliente precisa ver antes de te chamar, num link só.</p>
+  <div class="inc">
+   <div>Topo com nome e foto<small>Logo ou foto sua, e uma frase do que você faz</small></div>
+   <div>Serviços com preços<small>Cardápio, tabela ou lista organizada</small></div>
+   <div>Galeria de fotos<small>As melhores fotos do seu trabalho</small></div>
+   <div>Botão do WhatsApp<small>O cliente toca e cai direto na conversa</small></div>
+   <div>Link grátis para a bio<small>Endereço do Canva, ex: seunegocio.my.canva.site</small></div>
+   <div>1 rodada de ajustes<small>Trocou um preço ou foto? Eu ajusto 1 vez sem custo</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="band dark">
+ <div class="wrap">
+  <h2>Como funciona</h2>
+  <p class="kick">Simples, tudo pelo WhatsApp.</p>
+  <div class="steps">
+   <article><h3>Chame no WhatsApp</h3><p>Toque no botão verde e diga qual é o seu negócio.</p></article>
+   <article><h3>Pague R$47 no Pix</h3><p>Pagamento único, sem mensalidade.</p></article>
+   <article><h3>Mande suas informações</h3><p>Nome, serviços e preços, fotos e o seu número.</p></article>
+   <article><h3>Receba o link em até 24h</h3><p>Seu site no ar, pronto para colocar na bio e no status.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Modelos de site que eu faço</h2>
+  <p class="kick">Cada site fica com as cores, fotos e textos do seu negócio.</p>
+  <div class="gal" id="gal">
+   <figure><img src="../s-doces.jpg" alt="Modelo confeitaria" loading="lazy"><figcaption>Confeitaria</figcaption></figure>
+   <figure><img src="../s-bela.jpg" alt="Modelo manicure" loading="lazy"><figcaption>Manicure e unhas</figcaption></figure>
+   <figure><img src="../s-barbearia.jpg" alt="Modelo barbearia" loading="lazy"><figcaption>Salão e barbearia</figcaption></figure>
+   <figure><img src="../s-moda.jpg" alt="Modelo loja de roupas" loading="lazy"><figcaption>Loja de roupas</figcaption></figure>
+   <figure><img src="../s-oficina.jpg" alt="Modelo mecânica" loading="lazy"><figcaption>Mecânica e serviços</figcaption></figure>
+  </div>
+  <div class="nav"><button type="button" data-d="-1" aria-label="Anterior">←</button><button type="button" data-d="1" aria-label="Próximo">→</button></div>
+  <p style="color:var(--mute);font-size:14px;margin-top:10px">Modelos de exemplo com nomes inventados.</p>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Por que um site por R$47?</h2>
+  <div class="vs">
+   <article class="no"><h3>Agência ou programador</h3><ul>
+    <li>Normalmente centenas de reais</li>
+    <li>Muitas cobram mensalidade</li>
+    <li>Demora dias ou semanas</li>
+    <li>Você precisa explicar em reuniões</li></ul></article>
+   <article class="yes"><h3>Comigo</h3><ul>
+    <li>R$47, uma vez só</li>
+    <li>Sem mensalidade, o link é seu</li>
+    <li>Pronto em até 24h</li>
+    <li>Tudo resolvido pelo WhatsApp</li></ul></article>
+  </div>
+ </div>
+</section>
+
+<section class="band dark">
+ <div class="wrap send">
+  <div>
+   <h2>É só isso que você me manda</h2>
+   <p class="kick" style="margin-bottom:24px">Se não tiver foto boa, a gente usa as do seu Instagram.</p>
+   <a class="btn wa" href="#">Chamar no WhatsApp</a>
+  </div>
+  <div class="chat">
+   <div class="msg me">Oi! Quero o meu site pronto por R$47. Meu negócio é uma doceria 🧁</div>
+   <div class="msg">Oi! Me manda: nome do negócio, cidade, seus produtos com preço, de 4 a 8 fotos e o número do WhatsApp 😊</div>
+   <div class="msg me">Doces da Ana, Recife. Bolo 1kg R$80, cento de docinho R$90… (fotos)</div>
+   <div class="msg">Perfeito! Em até 24h te mando o link 🚀</div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Perguntas frequentes</h2>
+  <div class="faq">
+   <details><summary>Tem mensalidade?</summary><p>Não. Você paga R$47 uma vez e o site fica no ar no endereço grátis do Canva.</p></details>
+   <details><summary>Como é o endereço do site?</summary><p>É um link grátis no formato seunegocio.my.canva.site. Se um dia quiser um .com.br próprio, dá para comprar à parte e ligar no site.</p></details>
+   <details><summary>Em quanto tempo fica pronto?</summary><p>Em até 24h depois que eu recebo o pagamento e todas as informações.</p></details>
+   <details><summary>E se eu quiser mudar alguma coisa?</summary><p>Uma rodada de ajustes já está inclusa. Mudanças maiores depois disso a gente combina pelo WhatsApp.</p></details>
+   <details><summary>Não tenho fotos boas. E agora?</summary><p>Pode mandar as fotos do seu Instagram ou do celular. Eu escolho e organizo as melhores.</p></details>
+   <details><summary>Serve para o meu tipo de negócio?</summary><p>Serve para qualquer pequeno negócio que vende ou atende pelo WhatsApp: salão, manicure, doceria, lanchonete, loja, mecânica, serviços em casa e outros.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="band dark end">
+ <div class="wrap">
+  <h2 style="margin-bottom:0">Amanhã seu negócio pode estar com site.</h2>
+  <p>R$47 • pronto em até 24h • sem mensalidade</p>
+  <a class="btn wa" href="#">Quero meu site no WhatsApp</a>
+  <p class="foot">Achados do Dia • Atendimento pelo WhatsApp</p>
+ </div>
+</section>
+
+<div class="bar" id="bar"><div class="t">R$47<small>pronto em 24h</small></div><a class="btn wa" href="#">Chamar no WhatsApp</a></div>
+
+<script>
+{
+const WA='https://wa.me/5581983820413?text=Ol%C3%A1%21%20Quero%20o%20meu%20site%20pronto%20por%20R%2447.%20Meu%20neg%C3%B3cio%20%C3%A9%3A%20';
+document.querySelectorAll('a.wa').forEach(a=>{a.href=WA;a.addEventListener('click',()=>{try{fbq('track','Contact',{content_name:'Site feito para voce',value:47,currency:'BRL'})}catch(e){}})});
+const g=document.getElementById('gal');
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>{const f=g.querySelector('figure');g.scrollBy({left:(+b.dataset.d)*(f?f.getBoundingClientRect().width+18:240),behavior:'smooth'})}));
+const bar=document.getElementById('bar'),hero=document.querySelector('.hero');
+new IntersectionObserver(es=>es.forEach(en=>bar.classList.toggle('on',!en.isIntersecting))).observe(hero);
+}
+</script>
+</body>
+</html>
