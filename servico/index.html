@@ -90,6 +90,54 @@ details p{color:var(--mute);margin-top:8px}
 body{padding-bottom:84px}}
 @media(max-width:520px){.inc,.steps{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.btn{animation:none}.bar{transition:none}html{scroll-behavior:auto}}
+
+.demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"a p" "f p";column-gap:clamp(24px,5vw,60px);row-gap:20px;align-items:start}.da{grid-area:a}.dp{grid-area:p;align-self:center}.df{grid-area:f}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.tabs button{font:800 16px Figtree,sans-serif;padding:12px 18px;border-radius:999px;border:2px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;min-height:44px}
+.tabs button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.dphone{justify-self:center;width:min(330px,82vw);aspect-ratio:9/19;background:#0c0f1d;border-radius:48px;padding:12px;box-shadow:0 40px 80px #0b102055,0 0 0 2px #2b3358 inset;position:relative}
+.dphone .notch{position:absolute;left:50%;top:20px;width:90px;height:24px;margin-left:-45px;background:#000;border-radius:14px;z-index:3}
+.dscr{width:100%;height:100%;border-radius:38px;overflow-y:auto;overflow-x:hidden;background:#fff;scrollbar-width:none;position:relative;color:#121626}
+.dscr::-webkit-scrollbar{display:none}
+.url{position:sticky;top:0;z-index:2;background:#f1f3f8;font-size:11px;color:#5b6278;text-align:center;padding:30px 10px 8px;border-bottom:1px solid #e3e6ef}
+.dh{padding:26px 18px 24px;text-align:center;color:#fff}
+.dh .ic{font-size:44px}
+.dh h4{font-size:24px;font-weight:900;margin:6px 0 4px;letter-spacing:-.02em}
+.dh p{font-size:13px;opacity:.92}
+.dh a{display:inline-block;margin-top:14px;background:#fff;font-weight:900;font-size:13px;padding:9px 16px;border-radius:20px;text-decoration:none}
+.ds{padding:16px 14px}
+.ds h5{font-size:15px;font-weight:900;margin:0 0 10px}
+.dsv{display:grid;gap:8px}
+.dsv div{display:flex;justify-content:space-between;align-items:center;background:#f6f7fb;border-radius:12px;padding:10px 12px;font-size:13px;font-weight:700}
+.dsv b{white-space:nowrap}
+.dg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.dg i{aspect-ratio:1;border-radius:10px;display:grid;place-items:center;font-size:24px;font-style:normal}
+.dinfo{font-size:13px;color:#5b6278;line-height:1.6}
+.dwa{display:block;margin:6px 14px 18px;text-align:center;background:#1fa855;color:#fff;font-weight:900;font-size:15px;padding:14px;border-radius:16px;text-decoration:none}
+.dfloat{position:sticky;bottom:12px;margin-left:auto;margin-right:12px;width:50px;height:50px;border-radius:50%;background:#1fa855;display:grid;place-items:center;font-size:24px;box-shadow:0 8px 20px #0004}
+.hint{font-size:14px;color:var(--mute);text-align:center;margin-top:12px}
+.feat2{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.feat2 li{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.feat2 li span{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:20px;background:#e6f6ec}
+.feat2 b{display:block}
+.feat2 small{color:var(--mute);font-size:15px}
+.ig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px);align-items:center}
+.igp{justify-self:center;width:min(330px,82vw);background:#fff;color:#121626;border-radius:36px;padding:22px;box-shadow:0 30px 60px #0008}
+.igtop{display:flex;align-items:center;gap:16px}
+.igav{width:74px;height:74px;border-radius:50%;background:linear-gradient(135deg,#ff9a4d,#f07a2c);display:grid;place-items:center;font-size:34px;box-shadow:0 0 0 3px #fff,0 0 0 5px #e1306c}
+.igst{display:flex;gap:16px;font-size:13px;text-align:center}.igst b{display:block;font-size:16px}
+.igbio{font-size:14px;margin-top:14px;line-height:1.5}
+.iglink{display:inline-flex;gap:6px;align-items:center;color:#00376b;font-weight:800;background:#e8f0fe;border-radius:8px;padding:4px 8px;margin-top:6px;position:relative}
+.iglink::after{content:"👈 seu site";position:absolute;left:100%;margin-left:10px;white-space:nowrap;color:#1fa855;font-weight:900}
+.iggrid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:16px}.iggrid i{aspect-ratio:1;border-radius:6px;display:block}
+.tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative;margin-top:10px}
+.tl div{text-align:center;padding:0 8px;position:relative}
+.tl div::before{content:"";position:absolute;top:27px;left:50%;right:-50%;height:4px;background:#ffffff26}
+.tl div:last-child::before{display:none}
+.tl em{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 12px;border-radius:50%;background:var(--green);font-style:normal;font-size:26px;position:relative;z-index:1}
+.tl b{display:block;color:var(--mint);font-size:15px}
+.tl span{color:#cfd5ee;font-size:15px}
+@media(max-width:860px){.demo{grid-template-columns:minmax(0,1fr);grid-template-areas:"a" "p" "f"}.ig{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px}.tl div::before{display:none}}
 </style>
 <!-- Meta Pixel -->
 <script>
@@ -124,6 +172,35 @@ fbq('track','ViewContent',{content_name:'Site feito para voce',value:47,currency
  </div>
 </section>
 
+
+<section class="band" id="demo">
+ <div class="wrap demo">
+  <div class="da">
+   <h2>Veja como fica o seu site</h2>
+   <p class="kick" style="margin-bottom:20px">Escolha um tipo de negócio e role a tela do celular. É assim que o seu cliente vai ver.</p>
+   <div class="tabs" role="group" aria-label="Tipo de negócio">
+    <button type="button" data-b="0" aria-pressed="true">🧁 Doceria</button>
+    <button type="button" data-b="1">💅 Manicure</button>
+    <button type="button" data-b="2">💈 Barbearia</button>
+    <button type="button" data-b="3">👗 Loja</button>
+    <button type="button" data-b="4">🔧 Mecânica</button>
+   </div>
+
+  </div>
+  <div class="dp">
+   <div class="dphone"><div class="notch"></div><div class="dscr" id="dscr"></div></div>
+   <p class="hint">👆 Role dentro do celular • exemplo com nome inventado</p>
+  </div>
+  <div class="df">
+   <ul class="feat2">
+    <li><span>🏷️</span><div><b>Seus serviços com preço</b><small>O cliente já chega sabendo quanto custa.</small></div></li>
+    <li><span>📸</span><div><b>Galeria do seu trabalho</b><small>As melhores fotos, organizadas.</small></div></li>
+    <li><span>📍</span><div><b>Endereço e horário</b><small>Sem precisar responder a mesma pergunta toda hora.</small></div></li>
+    <li><span>💬</span><div><b>Botão do WhatsApp em tudo</b><small>Um toque e o cliente cai na sua conversa.</small></div></li>
+   </ul>
+  </div>
+ </div>
+</section>
 <section class="band">
  <div class="wrap">
   <h2>O que vem no seu site</h2>
@@ -152,6 +229,26 @@ fbq('track','ViewContent',{content_name:'Site feito para voce',value:47,currency
  </div>
 </section>
 
+
+<section class="band dark">
+ <div class="wrap ig">
+  <div>
+   <h2>Um link bonito na sua bio</h2>
+   <p class="kick">Coloque o link do site na bio do Instagram, no status e no WhatsApp Business. Quem clica vê tudo e já te chama.</p>
+   <div class="tl">
+    <div><em>💬</em><b>Hoje</b><span>Você me chama</span></div>
+    <div><em>📋</em><b>Hoje</b><span>Manda as informações</span></div>
+    <div><em>🛠️</em><b>Até 24h</b><span>Eu monto o site</span></div>
+    <div><em>🚀</em><b>Pronto</b><span>Link na sua bio</span></div>
+   </div>
+  </div>
+  <div class="igp">
+   <div class="igtop"><div class="igav">🧁</div><div class="igst"><div><b>128</b>posts</div><div><b>2.4 mil</b>seguidores</div><div><b>310</b>seguindo</div></div></div>
+   <div class="igbio"><b>Doces da Ana</b><br>Bolos e doces por encomenda 🎂<br>Recife • entregas sáb e dom<br><span class="iglink">🔗 docesdaana.my.canva.site</span></div>
+   <div class="iggrid"><i style="background:#ffd3ad"></i><i style="background:#f7a15a"></i><i style="background:#ffc48f"></i><i style="background:#f08a3c"></i><i style="background:#ffe0c2"></i><i style="background:#f9b37a"></i></div>
+  </div>
+ </div>
+</section>
 <section class="band">
  <div class="wrap">
   <h2>Modelos de site que eu faço</h2>
@@ -229,6 +326,24 @@ fbq('track','ViewContent',{content_name:'Site feito para voce',value:47,currency
 
 <script>
 {
+
+const BIZ=[
+ {n:'Doces da Ana',ic:'🧁',sub:'Bolos, doces e kits de festa',c1:'#ff9a4d',c2:'#f07a2c',t:'#f07a2c',url:'docesdaana',sv:[['Bolo de pote','R$12'],['Bolo 1kg','R$80'],['Cento de docinhos','R$90'],['Kit festa','R$150']],g:['🎂','🧁','🍫','🍓','🍰','🍬'],gb:'#fff1e4',info:'📍 Boa Viagem, Recife<br>🕒 Ter a sáb, 9h às 18h<br>🚗 Entrega a combinar'},
+ {n:'Studio Bela',ic:'💅',sub:'Unhas, alongamento e design',c1:'#ff8fb8',c2:'#e9437f',t:'#e9437f',url:'studiobela',sv:[['Pé e mão','R$45'],['Esmaltação em gel','R$60'],['Alongamento','R$120'],['Manutenção','R$80']],g:['💅','✨','💖','🌸','💎','🎀'],gb:'#ffe9f1',info:'📍 Centro<br>🕒 Seg a sáb, 8h às 19h<br>📅 Atendimento com horário marcado'},
+ {n:'Barbearia Rei',ic:'💈',sub:'Corte e barba com hora marcada',c1:'#3a3f55',c2:'#1a1d2b',t:'#b8860b',url:'barbeariarei',sv:[['Corte','R$35'],['Barba','R$25'],['Corte + barba','R$55'],['Pigmentação','R$30']],g:['💈','✂️','🧔','🪒','👑','🔥'],gb:'#f1efe8',info:'📍 Av. Principal, 200<br>🕒 Ter a sáb, 9h às 20h<br>☕ Café por conta da casa'},
+ {n:'Moda Lia',ic:'👗',sub:'Roupas femininas com envio rápido',c1:'#36c27a',c2:'#14935a',t:'#14935a',url:'modalia',sv:[['Vestidos','a partir de R$79'],['Blusas','a partir de R$39'],['Conjuntos','a partir de R$99'],['Envio','para todo o Brasil']],g:['👗','👚','👠','👜','🕶️','💍'],gb:'#e8f7ef',info:'📍 Loja física e online<br>🕒 Seg a sáb, 9h às 18h<br>📦 Envio em até 2 dias úteis'},
+ {n:'Oficina Zé',ic:'🔧',sub:'Mecânica com orçamento claro',c1:'#4d7cff',c2:'#2448c9',t:'#2448c9',url:'oficinaze',sv:[['Troca de óleo','R$120'],['Alinhamento','R$80'],['Revisão completa','R$250'],['Diagnóstico','grátis']],g:['🔧','🚗','🛞','⚙️','🔩','🛠️'],gb:'#e9efff',info:'📍 Rua das Oficinas, 45<br>🕒 Seg a sex, 8h às 18h<br>🧾 Orçamento sem compromisso'}];
+function site(b){return `<div class="url">🔒 ${b.url}.my.canva.site</div>
+<div class="dh" style="background:linear-gradient(160deg,${b.c1},${b.c2})"><div class="ic">${b.ic}</div><h4>${b.n}</h4><p>${b.sub}</p><a href="#" style="color:${b.c2}" onclick="return false">💬 Chamar no WhatsApp</a></div>
+<div class="ds"><h5 style="color:${b.t}">Serviços e preços</h5><div class="dsv">${b.sv.map(([a,v])=>`<div><span>${a}</span><b style="color:${b.t}">${v}</b></div>`).join('')}</div></div>
+<div class="ds"><h5 style="color:${b.t}">Fotos do trabalho</h5><div class="dg">${b.g.map(e=>`<i style="background:${b.gb}">${e}</i>`).join('')}</div></div>
+<div class="ds"><h5 style="color:${b.t}">Onde e quando</h5><p class="dinfo">${b.info}</p></div>
+<a class="dwa" href="#" onclick="return false">💬 Pedir pelo WhatsApp</a>
+<div class="dfloat">💬</div>`}
+const dscr=document.getElementById('dscr');
+function showBiz(i){dscr.innerHTML=site(BIZ[i]);dscr.scrollTop=0;document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.b==i))}
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{showBiz(+b.dataset.b);try{fbq('trackCustom','DemoNegocio',{tipo:BIZ[+b.dataset.b].n})}catch(e){}}));
+showBiz(0);
 const WA='https://wa.me/5581983820413?text=Ol%C3%A1%21%20Quero%20o%20meu%20site%20pronto%20por%20R%2447.%20Meu%20neg%C3%B3cio%20%C3%A9%3A%20';
 document.querySelectorAll('a.wa').forEach(a=>{a.href=WA;a.addEventListener('click',()=>{try{fbq('track','Contact',{content_name:'Site feito para voce',value:47,currency:'BRL'})}catch(e){}})});
 const g=document.getElementById('gal');
